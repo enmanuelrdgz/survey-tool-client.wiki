@@ -1,1 +1,1 @@
-Tengo la duda de si he escrito demasiados archivos css. Tal vez pueda escribir menos?
+Tengo la duda de si he escrito demasiados archivos css. Tal vez pueda escribir menos? basicamente he escrito un archivo por cada componente/pagina/layout. No creo que eso sea lo mas eficiente
