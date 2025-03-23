@@ -1,0 +1,1 @@
+Como las paginas de login y de registro son practicamente iguales, hice un componente AuthForm que proporciona los inputs de nickname y de password y el componente recibe como prop el endpoint al que se van a enviar esos datos. 
